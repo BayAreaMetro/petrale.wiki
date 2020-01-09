@@ -8,12 +8,13 @@ The Development Projects list contains events that are forced into the BAUS simu
 The list enters BAUS as a single csv file with the format. We want to be able to produce this file on-the-fly from a set of GIS files that will be updated over time. 
 
 ### Sources
-Currently we are building the list by combining information from 2 different time periods and 5 different sources. The time periods are:
+Currently we are building the list by combining information from 2 different time periods and 6 different sources. The time periods are:
 * 2011-2015
 * 2016 onward (though some of the inputs end in 2019 or 2020)
 The data sources are:
 * Costar has commercial and apartments (proprietary, do not post online)
 * Redfin has ownership residential
 * BASIS Parcel data has ownership residential
+* BASIS pipeline data has any type of developments but only for sfr, scl, son, Emeryville, South SF..
 * Our Manual maps are compiled by us to track projects not in other data
 * Our opp-sites map is compiled by us to represent potential large projects
