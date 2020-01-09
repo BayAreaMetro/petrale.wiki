@@ -3,3 +3,17 @@ The Development Projects list contains events that are forced into the BAUS simu
   * The pipeline of approved, funded, and highly likely projects in the early years of the forecast
   * Recent development that has occurred or is under construction but occurs after the forecast's base year
 2. Opportunity events that occur in select scenarios. These are large projects that are deemed feasible off model but won't get built in the normal process. For example, the posited redevelopment of a BART parking lot. 
+
+### Format
+The list enters BAUS as a single csv file with the format. We want to be able to produce this file on-the-fly from a set of GIS files that will be updated over time. 
+
+### Sources
+Currently we are building the list by combining information from 2 different time periods and 5 different sources. The time periods are:
+* 2011-2015
+* 2016 onward (though some of the inputs end in 2019 or 2020)
+The data sources are:
+* Costar has commercial and apartments (proprietary, do not post online)
+* Redfin has ownership residential
+* BASIS Parcel data has ownership residential
+* Our Manual maps are compiled by us to track projects not in other data
+* Our opp-sites map is compiled by us to represent potential large projects
