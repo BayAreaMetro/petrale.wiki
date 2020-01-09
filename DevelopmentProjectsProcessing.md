@@ -18,3 +18,12 @@ The data sources are:
 * BASIS pipeline data has any type of developments but only for sfr, scl, son, Emeryville, South SF..
 * Our Manual maps are compiled by us to track projects not in other data
 * Our opp-sites map is compiled by us to represent potential large projects
+
+### Process
+* Spatial join the 2010 parcels to each point file
+* add new clean fields for the final list to each file
+* translate variables into new fields
+* merge files for committed projects
+* build related demolish list
+* merge committed and opportunity projects
+* export csv (this csv still has proprietary data so do no post online)
